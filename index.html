@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Over a Cup of Tea | Learn English, one cozy conversation at a time</title>
+  <meta name="description" content="Friendly online English lessons for beginners, fluency, business English and IELTS/TOEFL. Free lessons, quizzes and a free trial class." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍵</text></svg>" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="logo" aria-label="Over a Cup of Tea home">
+        <svg class="logo-cup" viewBox="0 0 64 64" aria-hidden="true">
+          <path class="steam" d="M24 6c-3 4 3 6 0 10M32 4c-3 4 3 6 0 10M40 6c-3 4 3 6 0 10" />
+          <path class="cup" d="M12 24h36v10c0 10-8 18-18 18S12 44 12 34z" />
+          <path class="handle" d="M48 28h4a6 6 0 0 1 0 12h-5" />
+          <path class="saucer" d="M6 56h48" />
+        </svg>
+        <span data-i18n="brand">Over a Cup of Tea</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#courses" data-i18n="nav.courses">Courses</a></li>
+        <li><a href="#lessons" data-i18n="nav.lessons">Free Lessons</a></li>
+        <li><a href="#quiz" data-i18n="nav.quiz">Quizzes</a></li>
+        <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><button class="lang-toggle" id="langToggle" aria-label="Switch language">العربية</button></li>
+        <li><a href="#book" class="btn btn-small" data-i18n="nav.cta">Free Trial</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Online English lessons · All levels</p>
+          <h1 data-i18n="hero.title">Learn English, one cozy conversation at a time.</h1>
+          <p class="lead" data-i18n="hero.lead">Relaxed, friendly lessons that feel like chatting with a friend over tea. Build confidence for daily life, work, or your IELTS and TOEFL exams.</p>
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary" data-i18n="hero.cta1">Book your free trial lesson</a>
+            <a href="#lessons" class="btn btn-ghost" data-i18n="hero.cta2">Try a free lesson</a>
+          </div>
+          <ul class="hero-points">
+            <li data-i18n="hero.p1">1-on-1 &amp; small groups</li>
+            <li data-i18n="hero.p2">Beginner to advanced</li>
+            <li data-i18n="hero.p3">Flexible online times</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 380">
+            <circle cx="200" cy="200" r="170" class="art-bg" />
+            <g class="art-steam">
+              <path d="M165 120c-14 18 14 28 0 46" />
+              <path d="M200 105c-14 18 14 28 0 46" />
+              <path d="M235 120c-14 18 14 28 0 46" />
+            </g>
+            <ellipse cx="200" cy="320" rx="130" ry="18" class="art-saucer" />
+            <path d="M110 190h180v40c0 52-40 88-90 88s-90-36-90-88z" class="art-cup" />
+            <path d="M290 205h18a26 26 0 0 1 0 52h-24" class="art-handle" />
+            <path d="M110 190h180" class="art-rim" />
+            <path d="M140 240c10 30 30 48 60 52" class="art-shine" />
+          </svg>
+          <div class="bubble bubble-1">Hello! 👋</div>
+          <div class="bubble bubble-2">مرحباً</div>
+          <div class="bubble bubble-3">How's your day going?</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COURSES / WHO IT'S FOR ============ -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="courses.eyebrow">Choose your blend</p>
+          <h2 data-i18n="courses.title">A course for every learner</h2>
+          <p data-i18n="courses.sub">Whatever your level or goal, lessons are shaped around you.</p>
+        </div>
+
+        <div class="cards-4">
+          <article class="course-card">
+            <div class="course-icon">🌱</div>
+            <h3 data-i18n="c1.title">English for Beginners</h3>
+            <p class="level-tag">A1 – A2</p>
+            <p data-i18n="c1.text">Start from zero with simple, everyday English: greetings, numbers, shopping, and talking about yourself.</p>
+          </article>
+          <article class="course-card">
+            <div class="course-icon">💬</div>
+            <h3 data-i18n="c2.title">Fluency &amp; Conversation</h3>
+            <p class="level-tag">B1 – C1</p>
+            <p data-i18n="c2.text">Speak naturally and confidently. Real conversations, idioms, pronunciation, and fixing common mistakes.</p>
+          </article>
+          <article class="course-card">
+            <div class="course-icon">💼</div>
+            <h3 data-i18n="c3.title">Business English</h3>
+            <p class="level-tag">B1 – C1</p>
+            <p data-i18n="c3.text">Emails, meetings, presentations, and job interviews: the English you need to grow your career.</p>
+          </article>
+          <article class="course-card">
+            <div class="course-icon">🎓</div>
+            <h3 data-i18n="c4.title">IELTS &amp; TOEFL Prep</h3>
+            <p class="level-tag">B1 – C1</p>
+            <p data-i18n="c4.text">Clear strategies for all four skills, mock speaking tests, and detailed feedback on your writing.</p>
+          </article>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h4 data-i18n="s1.title">Book a free trial</h4>
+            <p data-i18n="s1.text">A relaxed 25-minute chat to meet each other and check your level.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h4 data-i18n="s2.title">Get your personal plan</h4>
+            <p data-i18n="s2.text">We set clear goals and choose 1-on-1 or group lessons that fit you.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h4 data-i18n="s3.title">Learn and grow</h4>
+            <p data-i18n="s3.text">Weekly online lessons, homework, and progress you can feel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LESSON LIBRARY ============ -->
+    <section class="section section-tint" id="lessons">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="lessons.eyebrow">Free lesson library</p>
+          <h2 data-i18n="lessons.title">Pour a cup and start learning</h2>
+          <p data-i18n="lessons.sub">Short lessons you can read anytime. Filter by level and skill.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter lessons">
+          <div class="filter-group" id="levelFilters">
+            <button class="chip active" data-level="all" data-i18n="f.all">All levels</button>
+            <button class="chip" data-level="Beginner" data-i18n="f.beginner">Beginner</button>
+            <button class="chip" data-level="Intermediate" data-i18n="f.intermediate">Intermediate</button>
+            <button class="chip" data-level="Business" data-i18n="f.business">Business</button>
+            <button class="chip" data-level="Exam" data-i18n="f.exam">IELTS/TOEFL</button>
+          </div>
+          <div class="filter-group" id="topicFilters">
+            <button class="chip active" data-topic="all" data-i18n="f.allTopics">All skills</button>
+            <button class="chip" data-topic="Grammar" data-i18n="f.grammar">Grammar</button>
+            <button class="chip" data-topic="Vocabulary" data-i18n="f.vocab">Vocabulary</button>
+            <button class="chip" data-topic="Speaking" data-i18n="f.speaking">Speaking</button>
+            <button class="chip" data-topic="Writing" data-i18n="f.writing">Writing</button>
+          </div>
+        </div>
+
+        <div class="lesson-grid" id="lessonGrid"></div>
+        <p class="empty-note" id="emptyNote" hidden data-i18n="lessons.empty">No lessons match yet. Try another filter.</p>
+      </div>
+    </section>
+
+    <!-- ============ QUIZ ============ -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="quiz.eyebrow">Test yourself</p>
+          <h2 data-i18n="quiz.title">Quick quizzes, instant feedback</h2>
+          <p data-i18n="quiz.sub">Pick a quiz, answer 5 questions, and see what to practise next.</p>
+        </div>
+
+        <div class="quiz-box">
+          <div class="quiz-tabs" id="quizTabs"></div>
+          <div class="quiz-body" id="quizBody"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section-tint" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="pricing.eyebrow">Simple pricing</p>
+          <h2 data-i18n="pricing.title">Choose your lesson plan</h2>
+          <p data-i18n="pricing.sub">All lessons are online. Your first lesson is always free.</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card">
+            <h3 data-i18n="pr1.title">Free Trial</h3>
+            <p class="price"><span>$0</span></p>
+            <p class="price-note" data-i18n="pr1.note">25 minutes · one time</p>
+            <ul>
+              <li data-i18n="pr1.l1">Meet your teacher</li>
+              <li data-i18n="pr1.l2">Level check</li>
+              <li data-i18n="pr1.l3">Personal learning plan</li>
+            </ul>
+            <a href="#book" class="btn btn-ghost" data-i18n="pr.cta1">Book free trial</a>
+          </article>
+
+          <article class="price-card featured">
+            <span class="badge" data-i18n="pr.popular">Most popular</span>
+            <h3 data-i18n="pr2.title">1-on-1 Lessons</h3>
+            <p class="price"><span>$25</span> <small data-i18n="pr2.per">/ lesson</small></p>
+            <p class="price-note" data-i18n="pr2.note">50 minutes · or 8 lessons for $180</p>
+            <ul>
+              <li data-i18n="pr2.l1">Lessons built around your goals</li>
+              <li data-i18n="pr2.l2">Flexible scheduling</li>
+              <li data-i18n="pr2.l3">Homework &amp; written feedback</li>
+              <li data-i18n="pr2.l4">Business &amp; exam prep included</li>
+            </ul>
+            <a href="#book" class="btn btn-primary" data-i18n="pr.cta2">Start 1-on-1</a>
+          </article>
+
+          <article class="price-card">
+            <h3 data-i18n="pr3.title">Small Group</h3>
+            <p class="price"><span>$80</span> <small data-i18n="pr3.per">/ month</small></p>
+            <p class="price-note" data-i18n="pr3.note">8 sessions · 3–6 learners</p>
+            <ul>
+              <li data-i18n="pr3.l1">Lots of speaking practice</li>
+              <li data-i18n="pr3.l2">Grouped by level</li>
+              <li data-i18n="pr3.l3">Friendly, supportive classmates</li>
+            </ul>
+            <a href="#book" class="btn btn-ghost" data-i18n="pr.cta3">Join a group</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo" aria-hidden="true">
+          <div class="photo-frame">
+            <span>👩‍🏫</span>
+            <!-- Replace with your photo: <img src="your-photo.jpg" alt="Your name"> -->
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="eyebrow" data-i18n="about.eyebrow">Meet your teacher</p>
+          <h2 data-i18n="about.title">Hello, I'm [Your Name] ☕</h2>
+          <p data-i18n="about.p1">[Write a short, warm introduction here: where you're from, how long you've been teaching English, and why you love it.]</p>
+          <p data-i18n="about.p2">My lessons are calm and patient. Mistakes are welcome here; they're how we learn. Together we'll build your English step by step, at a pace that feels right for you.</p>
+          <ul class="creds">
+            <li data-i18n="about.c1">[Your teaching certificate, e.g. CELTA / TEFL]</li>
+            <li data-i18n="about.c2">[Years of experience] teaching adults online</li>
+            <li data-i18n="about.c3">Speaks English &amp; Arabic</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section-tint" id="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2 data-i18n="faq.title">Questions over tea</h2>
+        </div>
+        <details>
+          <summary data-i18n="q1.q">I'm a complete beginner. Can I still join?</summary>
+          <p data-i18n="q1.a">Absolutely! Beginner lessons start from the very basics, and the Arabic version of this site is here to help you along the way.</p>
+        </details>
+        <details>
+          <summary data-i18n="q2.q">How do online lessons work?</summary>
+          <p data-i18n="q2.a">Lessons happen over video call (Zoom or Google Meet). You only need a phone or computer with a camera and a stable internet connection.</p>
+        </details>
+        <details>
+          <summary data-i18n="q3.q">What happens in the free trial?</summary>
+          <p data-i18n="q3.a">We chat for about 25 minutes, check your level, talk about your goals, and suggest the best plan for you. No payment and no pressure.</p>
+        </details>
+        <details>
+          <summary data-i18n="q4.q">Can I cancel or reschedule a lesson?</summary>
+          <p data-i18n="q4.a">Yes. Just let me know at least 24 hours before the lesson and we'll find a new time.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section" id="book">
+      <div class="container book-grid">
+        <div class="book-intro">
+          <p class="eyebrow" data-i18n="book.eyebrow">Your first cup is on us</p>
+          <h2 data-i18n="book.title">Book your free trial lesson</h2>
+          <p data-i18n="book.sub">Tell me a little about yourself and I'll reply within 24 hours to arrange a time that suits you.</p>
+          <div class="book-perks">
+            <p data-i18n="book.k1">✓ Free, 25 minutes</p>
+            <p data-i18n="book.k2">✓ No payment details needed</p>
+            <p data-i18n="book.k3">✓ Online, from anywhere</p>
+          </div>
+        </div>
+
+        <!--
+          To receive form messages by email, create a free form at https://formspree.io
+          and paste your endpoint into data-endpoint, e.g. data-endpoint="https://formspree.io/f/abcdwxyz"
+        -->
+        <form class="book-form" id="bookForm" data-endpoint="" novalidate>
+          <div class="field">
+            <label for="name" data-i18n="form.name">Full name</label>
+            <input id="name" name="name" type="text" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email" data-i18n="form.email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email" />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="level" data-i18n="form.level">Your English level</label>
+              <select id="level" name="level" required>
+                <option value="" data-i18n="form.choose">Choose…</option>
+                <option data-i18n="form.lv1">Beginner</option>
+                <option data-i18n="form.lv2">Intermediate</option>
+                <option data-i18n="form.lv3">Advanced</option>
+                <option data-i18n="form.lv4">Not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="goal" data-i18n="form.goal">Main goal</label>
+              <select id="goal" name="goal" required>
+                <option value="" data-i18n="form.choose">Choose…</option>
+                <option data-i18n="form.g1">Everyday English</option>
+                <option data-i18n="form.g2">Speaking fluency</option>
+                <option data-i18n="form.g3">Business English</option>
+                <option data-i18n="form.g4">IELTS / TOEFL</option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend data-i18n="form.format">Lesson type</legend>
+            <label class="radio"><input type="radio" name="format" value="1-on-1" checked /> <span data-i18n="form.f1">1-on-1</span></label>
+            <label class="radio"><input type="radio" name="format" value="Group" /> <span data-i18n="form.f2">Small group</span></label>
+          </fieldset>
+          <div class="field">
+            <label for="time" data-i18n="form.time">Preferred days &amp; times (with your time zone)</label>
+            <input id="time" name="time" type="text" data-i18n-ph="form.timePh" placeholder="e.g. Weekday evenings, GMT+3" />
+          </div>
+          <div class="field">
+            <label for="msg" data-i18n="form.msg">Anything else? (optional)</label>
+            <textarea id="msg" name="message" rows="3"></textarea>
+          </div>
+          <p class="form-error" id="formError" hidden data-i18n="form.error">Please fill in your name, a valid email, your level and your goal.</p>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">Request my free trial</button>
+          <div class="form-success" id="formSuccess" hidden>
+            <p class="success-cup">☕</p>
+            <h3 data-i18n="form.okTitle">Thank you! Your request is in.</h3>
+            <p data-i18n="form.okText">I'll be in touch within 24 hours to set up your free lesson. Talk soon!</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand" data-i18n="brand">Over a Cup of Tea</p>
+        <p data-i18n="footer.tag">Friendly online English lessons for every level.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#courses" data-i18n="nav.courses">Courses</a></li>
+        <li><a href="#lessons" data-i18n="nav.lessons">Free Lessons</a></li>
+        <li><a href="#quiz" data-i18n="nav.quiz">Quizzes</a></li>
+        <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+        <li><a href="#book" data-i18n="nav.cta">Free Trial</a></li>
+      </ul>
+      <p class="copyright">© <span id="year"></span> <span data-i18n="brand">Over a Cup of Tea</span></p>
+    </div>
+  </footer>
+
+  <!-- Lesson modal -->
+  <div class="modal" id="lessonModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
